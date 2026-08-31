@@ -1,34 +1,4 @@
 #  IITBay: Buy, Sell and Find @ IITB  
-
-**GitHub Repository:** [https://github.com/vineeth-babu/cs699Project](https://github.com/vineeth-babu/cs699Project)
-
-##  Team Details  
-
-**Team Name:** *Team Alpha*  
-###  Vineeth 
-- Built the complete Flask backend
-- Implemented all routes and logic
-- Designed database setup (`iitbay.db`)
-- Created login/register system and session management
-- Integrated Razorpay payment system for secure transactions
-
----
-
-###  Harshith Matta 
-- Designed UI layout and overall styling (`style.css`)
-- Implemented responsive design
-- Created `product_detail.html` and `lostfound_detail.html` pages
-- Implemented real-time chat system for user communication
-- Improved database column consistency and naming
-- Added notification system at app level and Gmail-based notifications using SSL and SMTP
----
-
-###  Jamala Mohan Sai Naik 
-- Created `buy_sell.html` and `lost_found.html` form pages
-- Handled frontend–backend integration
-- Tested navigation, form submission, and data flow across templates
-- Implemented notification display and ensured smooth user updates
-
 ---
 ## Code Structure
 
@@ -79,7 +49,7 @@ CS699PROJECT/
 ##  Setup Instructions
 
 ###  1. Clone the Repository
-git https://github.com/vineeth-babu/cs699Project.git
+[(https://github.com/harshith2302/SL_IITB/)](https://github.com/harshith2302/SL_IITB/)
 cd cs699Project
 
 ###  2. Create and Activate a Virtual Environment
